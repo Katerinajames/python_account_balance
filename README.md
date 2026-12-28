@@ -1,6 +1,6 @@
 ---
 
-#  account.py
+#  Account.py
 
 A Python program that demonstrates encapsulation with an `Account` class.
 
